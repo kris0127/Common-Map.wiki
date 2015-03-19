@@ -11,4 +11,126 @@ This is a Javascript map of the United States, helps you to show the us map by u
 <pre>`var map = $('#canvas_container').usmap(options);`</pre>
 
 ## Options
-Coming soon...
+* **stateStyles**<br>
+The styles for the state shapes. It has the default styles if no setting.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateStyles: {fill: 'gray'}
+})</pre>
+_style attributes:_<br>
+**fill**  The fill color of the shape or text.<br>
+**stroke** The stroke color of the shape or text.<br>
+**stroke-width** The width of the stroke.<br>
+**opacity** The opacity of the shape and stroke.<br>
+**font-size** The size of the text.<br>
+**text-anchor** The alignment of text.<br>
+_Look over API about SVG to read more attributes._
+
+* **stateTextStyles**<br>
+The styles for the text on state shapes.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateTextStyles: {fill: 'black'}
+})</pre>
+_style attributes:_ The same as stateStyles.
+
+* **stateSpecificStyles**<br>
+The styles for the specified state.<br>
+This is an object. Keys are the state abbrivation, and values are styles object.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateSpecificStyles: {
+             HI:{fill: 'green'},
+             TX:{fill: 'yellow'}
+       }
+})</pre>
+
+* **stateHoverStyles**<br>
+The hover styles for the state shapes.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateHoverStyles: {
+             fill: 'gray',
+             opacity: 0.8
+       }
+})</pre>
+
+* **stateTextHoverStyles**<br>
+The hover styles for the text on state shapes.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateTextHoverStyles: {
+             fill: 'black',
+             font-size: 20px
+       }
+})</pre>
+
+* **stateSpecificHoverStyles**<br>
+The hover styles for the specified state.<br>
+This is an object. Keys are the state abbrivation, and values are styles object.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateSpecificHoverStyles: {
+             HI:{fill: 'white'},
+             TX:{fill: 'white'}
+       }
+})</pre>
+
+* **showStateText**<br>
+True to show text(default text is state name) on state shapes,false to hide.Default to true.
+<pre>
+var map = $('#canvas_container').usmap({
+       showStateText: false
+})</pre>
+
+* **stateExtraText**<br>
+Except for state name,text showing on the specified state.
+This is an object.Keys are the state abbrivation, and values are text string array.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateExtraText: {
+             TX:['9000','state'],
+             MT:['write some sentences']
+       }
+})</pre>
+
+* **textDoNotShow**<br>
+An array of states without any text on.The values are the state abbrivation.
+<pre>
+var map = $('#canvas_container').usmap({
+       textDoNotShow: ['DE','MD','NJ','RT']
+})</pre>
+
+* **tooltip**<br>
+A string or a function for tooltip text.Default to no tooltip.
+<pre>
+var map = $('#canvas_container').usmap({
+       tooltip: 'This is a tooltip'
+})</pre>
+<pre>
+var map = $('#canvas_container').usmap({
+       tooltip: function(id){
+             return id;
+       }
+})</pre>
+
+* **tooltipStyles**<br>
+The styles for tooltip.<br>
+<pre>
+var map = $('#canvas_container').usmap({
+       tooltipStyles: {
+             border: 'solid 1px gray',
+             background: 'black',
+             opacity: 0.9
+       }
+})</pre>
+
+* **stateHoverAnimation**<br>
+The time in milliseconds for the animation between styles when hovering over a state shape.Default to 0.
+<pre>
+var map = $('#canvas_container').usmap({
+       stateHoverAnimation: 500
+})</pre>
+
+## Methods
+comming soon..
