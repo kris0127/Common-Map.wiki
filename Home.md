@@ -1,7 +1,6 @@
 # Welcome to the USMap wiki!
-
 This is a Javascript map of the United States, helps you to show the us map by using this as a jQuery plugin. You can configure styles of each state and use JQuery event to bind your own action.
-
+![](https://github.com/kris0127/USMap/blob/master/us-map/Effect%20Img.jpg?raw=true)
 ## Using
 * First, you must inculde the USMap script.<br>
 <pre>`<script src="js/us-map.js"></script>`</pre>
