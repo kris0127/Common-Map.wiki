@@ -18,7 +18,7 @@ This plugin default to create us map.You can change to other map after including
                 paths: cn_paths
           });
     });`</pre>
-
+We will describe options,methods and events by using US Map as example below.
 ## Options
 * **stateStyles**<br>
 The styles for the state shapes. It has the default styles if no setting.
@@ -142,4 +142,37 @@ var map = $('#canvas_container').usmap({
 })</pre>
 
 ## Methods
-comming soon..
+* **changeSpecificStateStyle**(stateName,style)<br>
+Change styles of the the specified state shape.
+<pre>
+var map = $('#canvas_container').usmap(options);
+map.changeSpecificStateStyle('HI',{fill:'green'});
+</pre>
+
+* **setText**(stateName,text)<br>
+Set text on the specified state shape.
+<pre>
+var map = $('#canvas_container').usmap(options);
+map.setText('HI','Set new text.');
+</pre>
+
+* **setTooltip**(tooltip)<br>
+Set tooltip for the map.Param 'tooltip' is a function or a string.
+<pre>
+var map = $('#canvas_container').usmap(options);
+map.setTooltip('This is a new tooltip');
+</pre>
+
+## Event
+* click(event)<br>
+When the user clicks on a shape.
+<pre>
+var map = $('#canvas_container').usmap({
+        click:function(event){}
+});</pre>
+
+* mouseover(event)<br>
+When the user moves mouse over a shape.
+
+* mouseout(event)<br>
+When the user moves mouse out of a shape.
