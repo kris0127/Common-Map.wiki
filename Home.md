@@ -1,14 +1,23 @@
-# Welcome to the USMap wiki!
+# Welcome to the CommonMap wiki!
 This is a Javascript map of the United States, helps you to show the us map by using this as a jQuery plugin. You can configure styles of each state and use JQuery event to bind your own action.<br>
 This plugin can also support other country just need to provide the related svg.
 ![](https://github.com/kris0127/USMap/blob/master/us-map/Effect%20Img.jpg?raw=true)
 ## Using
-* First, you must inculde the USMap script.<br>
-<pre>`<script src="js/us-map.js"></script>`</pre>
+* First, you must inculde the CommonMap script.<br>
+<pre>`<script src="js/common-map.js"></script>`</pre>
 * Then create a element to set map on your page.Setting width and height you needed.<br>
 <pre>`<div id="canvas_container" style="width: 300px; height: 300px;"></div>`</pre>
 * After document ready, you can put map into the element.<br>
-<pre>`var map = $('#canvas_container').usmap(options);`</pre>
+<pre>`$(document).ready(function() {
+          var map = $('#canvas_container').usmap(options);
+    });`</pre>
+This plugin default to create us map.You can change to other map after including related svg paths script and configure 'paths' property.
+<pre>`<script src="js/cn_paths.js"></script>
+    $(document).ready(function() {
+          var map = $('#canvas_container').usmap({
+                paths: cn_paths
+          });
+    });`</pre>
 
 ## Options
 * **stateStyles**<br>
